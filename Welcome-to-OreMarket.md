@@ -1,1 +1,0 @@
-As the plugin receives more updates more stuff will be added here.
