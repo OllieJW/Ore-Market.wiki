@@ -4,3 +4,7 @@
 * [Placeholders](https://github.com/OllieJW/Ore-Market/wiki/Placeholders)
 ## Events
 * [Market Crash](https://github.com/OllieJW/Ore-Market/wiki/MarketCrash)
+## Other
+* [Discord](https://discord.gg/tFhTcQ6yMn)
+* [Donate](https://www.paypal.com/donate/?hosted_button_id=4P27T4TX3SSYY)
+* [Resource](https://www.spigotmc.org/resources/ore-market-stock-market-for-ores-in-minecraft.91015/)
