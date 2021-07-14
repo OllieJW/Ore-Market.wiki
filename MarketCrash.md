@@ -12,4 +12,4 @@ When the market crashes, the ores will drop by `amount`% and an alert will be se
 
 Example:
 ![Stocks decreased](https://ibb.co/SKMBdB7)
-![Chat Message](https://ibb.co/q5rmM58)
+![Chat Message](https://i.ibb.co/cLr2cL9/Screenshot-2021-07-14-120020.png)
