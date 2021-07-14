@@ -10,3 +10,4 @@
 | [change] | Ore's value change (Value-Cost) |
 | [percent] | Ore's value change percentage |
 | [balance] | Player's balance |
+| [player] | Player's name |
