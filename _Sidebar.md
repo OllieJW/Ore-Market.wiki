@@ -2,6 +2,7 @@
 ## Important
 * [Commands](https://github.com/OllieJW/Ore-Market/wiki/Commands-and-Permissions)
 * [Placeholders](https://github.com/OllieJW/Ore-Market/wiki/Placeholders)
+* [Making a GUI](https://github.com/OllieJW/Ore-Market/wiki/Gui)
 ## Events
 * [Market Crash](https://github.com/OllieJW/Ore-Market/wiki/MarketCrash)
 ## Other
