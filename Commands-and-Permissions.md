@@ -5,4 +5,5 @@
 | :---------: | :----------------: | :----------------------------: |
 | /openmarket | oremarket.open     | Opens the OreMarket GUI        |
 | /om-reload  | oremarket.reload   | Reloads the OreMarket Config   |
-|             | oremarket.ignore   | Doesn't see any messages       |
+| /om-stats   | oremarket.stats    | View the server specific stats |
+| /om-crash   | oremarket.crash    | Crashes the market             |
