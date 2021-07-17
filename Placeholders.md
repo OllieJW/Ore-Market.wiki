@@ -11,6 +11,7 @@
 | [player] | Player's name |
 
 ### Placeholder API (Works everywhere)
+_(No download command)_
 | Placeholder | Description        |
 | :---------: | :----------------: |
 | %oremarket_name_{item-slot}% | Ore's name |
