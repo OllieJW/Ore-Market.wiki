@@ -22,14 +22,16 @@
   item: PLAYER_HEAD               -- Material
   head: 'Player_name'             -- Head name
   name: '&bHead'                  -- Item Name
-  copymeta: true                  -- Required (Copies name and lore too)
+  flags:
+    copymeta: true                -- Required (Copies name and lore too)
 ```
 ## Item flags
 ```
-  copymeta: true   -- Copy item meta (Required for heads)
-  buyonly: true    -- Can only buy this item
-  sellonly: true   -- Can only sell this item
-  hide: true       -- Item is hidden from chat messages
+  flags:
+    copymeta: true   -- Copy item meta (Required for heads)
+    buyonly: true    -- Can only buy this item
+    sellonly: true   -- Can only sell this item
+    hide: true       -- Item is hidden from chat messages
 ```
 ## Item commands
 ```
